@@ -1,0 +1,27 @@
+# Visual Studio / .NET
+bin/
+obj/
+**/bin/
+**/obj/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ASP.NET temporary files
+Generated
+temp/
+*.dbmdl
+
+# Rider
+.idea/
+*.sln.iml
+
+# Local history
+.vscode/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
