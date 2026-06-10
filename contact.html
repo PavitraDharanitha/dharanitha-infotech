@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Dharanitha InfoTech</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Navigation Sidebar -->
+            <nav class="col-md-3 col-lg-2 sidebar">
+                <div class="sidebar-sticky">
+                    <div class="sidebar-header">
+                        <div class="company-logo">
+                            <i class="bi bi-laptop"></i>
+                            <h2>Dharanitha InfoTech</h2>
+                        </div>
+                        <p class="tagline">Innovative IT Solutions</p>
+                    </div>
+                    
+                    <ul class="nav flex-column">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                <i class="bi bi-house-door"></i> Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">
+                                <i class="bi bi-info-circle"></i> About Us
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">
+                                <i class="bi bi-briefcase"></i> Services
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="portfolio.html">
+                                <i class="bi bi-images"></i> Portfolio
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contact.html">
+                                <i class="bi bi-envelope"></i> Contact
+                            </a>
+                        </li>
+                    </ul>
+                    
+                    <div class="sidebar-footer">
+                        <p><i class="bi bi-telephone"></i> +91 9913749622</p>
+                        <p><i class="bi bi-envelope"></i> info@dharanitha.com</p>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="col-md-9 col-lg-10 main-content">
+                <header class="page-header">
+                    <h1>Contact Us</h1>
+                </header>
+
+                <section class="content-section">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-10 mx-auto">
+                                <div class="row">
+                                    <!-- Contact Information -->
+                                    <div class="col-md-5">
+                                        <div class="contact-info">
+                                            <h3>Get in Touch</h3>
+                                            <p>We'd love to hear from you. Reach out to us using any of the following methods:</p>
+                                            
+                                            <div class="contact-details mt-4">
+                                                <div class="contact-item">
+                                                    <i class="bi bi-geo-alt"></i>
+                                                    <div>
+                                                        <h5>Address</h5>
+                                                        <p>4th Floor, Riverfront Plaza,
+Ashram Road,
+Near Sabarmati Riverfront<br>Ahmedabad,
+Gujarat, India.</p>
+                                                    </div>
+                                                </div>
+                                                
+                                                <div class="contact-item">
+                                                    <i class="bi bi-telephone"></i>
+                                                    <div>
+                                                        <h5>Phone</h5>
+                                                        <p>+91 9913749622</p>
+                                                    </div>
+                                                </div>
+                                                
+                                                <div class="contact-item">
+                                                    <i class="bi bi-envelope"></i>
+                                                    <div>
+                                                        <h5>Email</h5>
+                                                        <p>info@dharanitha.com<br>support@dharanitha.com</p>
+                                                    </div>
+                                                </div>
+                                                
+                                                <div class="contact-item">
+                                                    <i class="bi bi-clock"></i>
+                                                    <div>
+                                                        <h5>Business Hours</h5>
+                                                        <p>Monday - Friday: 10:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 2:00 PM</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Contact Form -->
+                                    <div class="col-md-7">
+                                        <div class="contact-form">
+                                            <h3>Send us a Message</h3>
+                                            <form id="contactForm">
+                                                <div class="mb-3">
+                                                    <label for="name" class="form-label">Full Name *</label>
+                                                    <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                                                    <div class="invalid-feedback">Please enter your name.</div>
+                                                </div>
+                                                
+                                                <div class="mb-3">
+                                                    <label for="email" class="form-label">Email Address *</label>
+                                                    <input type="email" class="form-control" id="email" placeholder="your.email@example.com" required>
+                                                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                                                </div>
+                                                
+                                                <div class="mb-3">
+                                                    <label for="phone" class="form-label">Phone Number</label>
+                                                    <input type="tel" class="form-control" id="phone" placeholder="(555) 123-4567">
+                                                </div>
+                                                
+                                                <div class="mb-3">
+                                                    <label for="subject" class="form-label">Subject</label>
+                                                    <select class="form-select" id="subject">
+                                                        <option selected>Select a subject</option>
+                                                        <option value="general">General Inquiry</option>
+                                                        <option value="support">Technical Support</option>
+                                                        <option value="quote">Request a Quote</option>
+                                                        <option value="service">Service Information</option>
+                                                    </select>
+                                                </div>
+                                                
+                                                <div class="mb-3">
+                                                    <label for="message" class="form-label">Message *</label>
+                                                    <textarea class="form-control" id="message" rows="5" placeholder="Your message here..." required></textarea>
+                                                    <div class="invalid-feedback">Please enter your message.</div>
+                                                </div>
+                                                
+                                                <div class="mb-3 form-check">
+                                                    <input type="checkbox" class="form-check-input" id="newsletter">
+                                                    <label class="form-check-label" for="newsletter">
+                                                        Subscribe to our newsletter
+                                                    </label>
+                                                </div>
+                                                
+                                                <button type="submit" class="btn btn-primary">Send Message</button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Map Placeholder -->
+                                <div class="map-section mt-5">
+                                    <h3>Our Location</h3>
+                                    <div class="map-placeholder">
+                                        <div class="map-content">
+                                            <i class="bi bi-geo-alt-fill"></i>
+                                            <p>4th Floor, Riverfront Plaza,
+Ashram Road,
+Near Sabarmati Riverfront<br>Ahmedabad,
+Gujarat, India.</p>
+                                            <a href="#" class="btn btn-outline-primary">Get Directions</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <footer class="footer">
+                    <div class="container">
+                        <p>&copy; 2026 Dharanitha InfoTech. All rights reserved.</p>
+                    </div>
+                </footer>
+            </main>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
