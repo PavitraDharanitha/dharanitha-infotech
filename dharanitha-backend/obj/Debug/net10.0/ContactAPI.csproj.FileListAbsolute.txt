@@ -1,8 +1,0 @@
-P:\dharanitha-infotech\dharanitha-backend\obj\Debug\net10.0\ContactAPI.csproj.AssemblyReference.cache
-P:\dharanitha-infotech\dharanitha-backend\obj\Debug\net10.0\rpswa.dswa.cache.json
-P:\dharanitha-infotech\dharanitha-backend\obj\Debug\net10.0\ContactAPI.GeneratedMSBuildEditorConfig.editorconfig
-P:\dharanitha-infotech\dharanitha-backend\obj\Debug\net10.0\ContactAPI.AssemblyInfoInputs.cache
-P:\dharanitha-infotech\dharanitha-backend\obj\Debug\net10.0\ContactAPI.AssemblyInfo.cs
-P:\dharanitha-infotech\dharanitha-backend\obj\Debug\net10.0\ContactAPI.csproj.CoreCompileInputs.cache
-P:\dharanitha-infotech\dharanitha-backend\obj\Debug\net10.0\ContactAPI.MvcApplicationPartsAssemblyInfo.cs
-P:\dharanitha-infotech\dharanitha-backend\obj\Debug\net10.0\ContactAPI.MvcApplicationPartsAssemblyInfo.cache
